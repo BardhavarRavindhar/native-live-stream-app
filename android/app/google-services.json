@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "152630496642",
+    "project_id": "jamrack-8fd98",
+    "storage_bucket": "jamrack-8fd98.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152630496642:android:17711e8991744c93ce139b",
+        "android_client_info": {
+          "package_name": "com.jamrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "152630496642-ac1rn6ntoqaedmqhjf5nvojchvvufkqs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jamrack",
+            "certificate_hash": "c71cfef6f67f1b73de65a66a018c340e1aa6025c"
+          }
+        },
+        {
+          "client_id": "152630496642-gcdddj3821hcfkilhuv0c60ji2ithb6b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jamrack",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "152630496642-qlo27r0u2v98imccnq37ng5v6ertj7ri.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0NB7wLKBI--rr2CYiqzDTFVyewq5YPWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "152630496642-qlo27r0u2v98imccnq37ng5v6ertj7ri.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "152630496642-j9agt256sevn14ji2bnsngt5sbudd7ps.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.jamrack"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

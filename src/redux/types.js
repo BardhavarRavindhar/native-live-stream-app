@@ -1,0 +1,4 @@
+export default {
+  CLEAR_REDUX_STATE: 'CLEAR_REDUX_STATE',
+  USER_AUTH: 'USER_AUTH',
+};
